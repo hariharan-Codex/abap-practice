@@ -1,0 +1,4 @@
+@EndUserText.label: 'SO_INFO'
+define service ZUI_SO_INFO {
+  expose ZCDS_SO_INFO_Odata as SalesOrderInfo;
+}
