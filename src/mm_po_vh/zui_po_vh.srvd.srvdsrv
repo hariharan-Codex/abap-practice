@@ -1,0 +1,6 @@
+@EndUserText.label: 'Service Def: PurchaseOrder Overview'
+define service ZUI_PO_VH {
+  expose ZC_PurchaseOrder      as PurchaseOrder;
+  expose ZI_Supplier_VH        as Supplier;
+  expose ZI_PurchasingGroup_VH as PurchasingGroup;
+}
