@@ -1,0 +1,4 @@
+@EndUserText.label: 'SalesOverview'
+define service ZUI_SALES_OVP {
+  expose ZC_SalesOverview as SalesOverview;
+}

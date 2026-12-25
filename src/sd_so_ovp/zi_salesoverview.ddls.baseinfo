@@ -1,0 +1,8 @@
+{
+  "BASEINFO": {
+    "FROM": [
+      "KNA1",
+      "VBAK"
+    ]
+  }
+}
