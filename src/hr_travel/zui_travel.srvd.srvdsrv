@@ -1,0 +1,5 @@
+@EndUserText.label: 'Leave Request'
+define service ZUI_TRAVEL {
+  expose ZC_TravelRequest as Travel;
+  expose ZC_TravelExpense as Expense;
+}

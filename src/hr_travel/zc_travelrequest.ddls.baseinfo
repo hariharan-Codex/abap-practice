@@ -1,0 +1,10 @@
+{
+  "BASEINFO": {
+    "FROM": [
+      "ZI_TRAVELREQUESTSTATUS"
+    ],
+    "ASSOCIATED": [
+      "ZC_TRAVELEXPENSE"
+    ]
+  }
+}
